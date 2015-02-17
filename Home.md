@@ -111,13 +111,13 @@ The viewable area cursor positions are as follows for almost all HD44780 based L
 
 To perform a cursor move a series of steps must occur:
 
-1) You will need to determine the correct decimal position to move to. For example, the viewable position three on the second line of a 16 character display is 66.
+1. You will need to determine the correct decimal position to move to. For example, the viewable position three on the second line of a 16 character display is 66.
 
-2) Set bit 7 (the highest bit) of that decimal number to '1'. Position 66 + 128 = 194.
+2. Set bit 7 (the highest bit) of that decimal number to '1'. Position 66 + 128 = 194.
 
-3) Now transmit the special character 254 to tell the SerLCD you want to send a command.
+3. Now transmit the special character 254 to tell the SerLCD you want to send a command.
 
-4) Finally, transmit the number 194. The cursor is now sitting in the third position of the second line.
+4. Finally, transmit the number 194. The cursor is now sitting in the third position of the second line.
 
 ###3.4 Splash Screen
 
