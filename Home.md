@@ -27,15 +27,19 @@ SerLCD v2.5 has some new features that make the SerLCD even more powerful and ec
 
 ###2 Interface Specifications
 
--> **Default communications occur at 9600 bps with 8 bits of data, 1 start bit, 1 stop bit, and no parity.** <-
+**Default communications occur at 9600 bps with 8 bits of data, 1 start bit, 1 stop bit, and no parity.**
 
 The SerLCD is controlled using actual ASCII characters. This means that if you pass the ASCII character 'r' to the module an 'r' will be display on the LCD at the next cursor position. There are only two exceptions to this. These are the command characters decimal 254 (0xFE) and 124 (0x7C).
 
 ###3 Configuration
 
--> **All setting are stored on onboard EEPROM and loaded during power up.** <-
+**All setting are stored on onboard EEPROM and loaded during power up.**
 
-Backlight Brightness
+###3.1 Backlight
+
+The SerLCD v2.5 pulse width modulates the backlight via a 1A BJT transistor. This allows the user to set 1 of 30 different brightness settings.
+
+**Backlight Brightness**
 
 | Brightness | Value |
 |:------------:|:-------:|
@@ -44,10 +48,6 @@ Backlight Brightness
 | 73% On     | 150   |
 | Fully On   | 157   |
 | Not Valid  | 158   |
-
-###3.1 Backlight
-
-The SerLCD v2.5 pulse width modulates the backlight via a 1A BJT transistor. This allows the user to set 1 of 30 different brightness settings.
 
 By sending the special command character 0x7C (decimal 124) followed by a number 128 to 157 the backlight PWM value will be set. This is handy when power consumption of the unit must be minimized. By reducing the brightness the overall backlight current consumption is reduced.
 
