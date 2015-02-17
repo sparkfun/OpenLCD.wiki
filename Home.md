@@ -92,6 +92,7 @@ Clear display and set cursor position are the two commands that affect the SerLC
 The viewable area cursor positions are as follows for almost all HD44780 based LCDs:
 
 16 Character Displays
+
 | Line Number | Viewable Cursor Positions |
 |:-------------------------:|:---------------:|
 | 1 | 0-15 |
