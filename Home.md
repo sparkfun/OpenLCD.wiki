@@ -1,6 +1,6 @@
 Todo:
 
-JST connections
+JST connections: https://www.sparkfun.com/tutorials/246
 current draw at various on/off configurations
 
 ##1 Overview
