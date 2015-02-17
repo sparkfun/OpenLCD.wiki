@@ -134,4 +134,17 @@ The SerLCD v2.5 defaults to 9600 baud but can be set to a variety of baud rates.
 
 If the SerLCD gets into an unknown state or you otherwise can't communicate with it enter 18 (0x12) at 9600 baud while the splash screen is active and the unit will reset to 9600 baud.
 
+###4 Hardware
+
+###4.1 VCC and Current Draw
+
+The SerLCD v2.5 should only be powered by 5V DC. Higher than 5.5V will cause damaged to the PIC, LCD, and backlight (if attached).
+
+###4.2 Contrast Control
+
+Ther SerLCD v2.5 comes equipped with a 10k potentiometer to control the contrast of the LCD. This is set during assembly and testing but may need adjustment for your specific LCD module. Temperature and supply voltage can effect the contrast of the LCD.
+
+###4.3 Hi-Current Control Pin
+
+The SerLCD v2.5 uses a general purpose 1000mA PNP transistor to control the backlight. If you purchased the SerLCD module you may use this pin as a general purpose, high power control pin. If you issue the backlight on/off command to the SerLCD pin 15 (next to the last pin) will source VCC on/off. Pin 16 (last pin above 'www.sparkfun.com') is connected to ground.
 
