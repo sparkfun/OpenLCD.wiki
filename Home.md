@@ -1,7 +1,8 @@
 Todo:
 
-Version 2.5 vs v3
-Tables in markdown
+Version 2 (16F688 @ 8MHz), 2.5 (16LF88 @ 10MHz) vs v3 (ATmega328P)
+JST connections
+current draw at various on/off configurations
 
 ##1 Overview
 
@@ -155,3 +156,17 @@ Ther SerLCD v2.5 comes equipped with a 10k potentiometer to control the contrast
 ###4.3 Hi-Current Control Pin
 
 The SerLCD v2.5 uses a general purpose 1000mA PNP transistor to control the backlight. If you purchased the SerLCD module you may use this pin as a general purpose, high power control pin. If you issue the backlight on/off command to the SerLCD pin 15 (next to the last pin) will source VCC on/off. Pin 16 (last pin above 'www.sparkfun.com') is connected to ground.
+
+##5 Revisions
+
+###Version 3
+
+Version 3.0 of SerLCD utilized the Atmel ATmega328P and ran at 10MHz. This version was first produced in April of 2015.
+
+###Version 2.5
+
+Version 2.5 of SerLCD utilized the PIC 16LF88 and ran at 10MHz. This version was in production from July of 2006 through September of 2015.
+
+###Version 2 
+
+Version 2 of SerLCD utilized the PIC 16F688 and ran at 8MHz. This version was in production prior to June of 2006.
