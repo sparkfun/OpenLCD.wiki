@@ -3,7 +3,7 @@ Todo:
 Version 2.5 vs v3
 Tables in markdown
 
-###1 Overview
+##1 Overview
 
 The SerLCD v2.5 is a simple and cost effective solution for interfacing to Liquid Crystal Displays (LCDs) based on the HD44780 controller. The SerLCD module takes incoming 9600bps TTL level signals and displays those characters on the LCD screen. Only three wires - 5V, GND, and Signal - are needed to interface to the LCD.
 
@@ -25,13 +25,13 @@ SerLCD v2.5 has some new features that make the SerLCD even more powerful and ec
 * User definable splash screen
 * Boot-up display can be turned on/off via firmware
 
-###2 Interface Specifications
+##2 Interface Specifications
 
 **Default communications occur at 9600 bps with 8 bits of data, 1 start bit, 1 stop bit, and no parity.**
 
 The SerLCD is controlled using actual ASCII characters. This means that if you pass the ASCII character 'r' to the module an 'r' will be display on the LCD at the next cursor position. There are only two exceptions to this. These are the command characters decimal 254 (0xFE) and 124 (0x7C).
 
-###3 Configuration
+##3 Configuration
 
 **All setting are stored on onboard EEPROM and loaded during power up.**
 
@@ -57,12 +57,14 @@ The SerLCD v2.5 firwamre includes settings to interface to the following types o
 
 If you purchase the SerLCD soldered to an LCD it has already been configured to work with that specific LCD. You should not have to configure anything.
 
-LCD Setup
-LCD Type Value
-20 Characters Wide 3
-16 Characters Wide 4
-4 Lines 5
-2 Lines 6
+**LCD Setup**
+
+| LCD Type           | Value |
+|:--------------------:|:-------:|
+| 20 Characters Wide | 3     |
+| 16 Characters Wide | 4     |
+| 4 Lines            | 5     |
+| 2 Lines            | 6     |
 
 If you purchased the SerLCD module by itself you will have to tell the module what type of LCD it is going to be or is currently attached to.
 
@@ -139,7 +141,7 @@ The SerLCD v2.5 defaults to 9600 baud but can be set to a variety of baud rates.
 
 If the SerLCD gets into an unknown state or you otherwise can't communicate with it enter 18 (0x12) at 9600 baud while the splash screen is active and the unit will reset to 9600 baud.
 
-###4 Hardware
+##4 Hardware
 
 ###4.1 VCC and Current Draw
 
