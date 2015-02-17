@@ -1,6 +1,5 @@
 Todo:
 
-Version 2 (16F688 @ 8MHz), 2.5 (16LF88 @ 10MHz) vs v3 (ATmega328P)
 JST connections
 current draw at various on/off configurations
 
