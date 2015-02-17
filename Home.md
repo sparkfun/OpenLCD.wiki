@@ -36,6 +36,7 @@ The SerLCD is controlled using actual ASCII characters. This means that if you p
 -> **All setting are stored on onboard EEPROM and loaded during power up.** <-
 
 Backlight Brightness
+
 | Brightness | Value |
 |:------------:|:-------:|
 | Off        | 128   |
