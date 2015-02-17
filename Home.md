@@ -1,4 +1,7 @@
-Welcome to the SerLCD wiki!
+Todo:
+
+Version 2.5 vs v3
+Tables in markdown
 
 ###1 Overview
 
@@ -33,12 +36,13 @@ The SerLCD is controlled using actual ASCII characters. This means that if you p
 -> **All setting are stored on onboard EEPROM and loaded during power up.** <-
 
 Backlight Brightness
-Value  Brightness
-128 Off
-140 40% On
-150 73% On
-157 Fully On
-158 Not Valid
+| Brightness | Value |
+|:------------:|:-------:|
+| Off        | 128   |
+| 40% On     | 140   |
+| 73% On     | 150   |
+| Fully On   | 157   |
+| Not Valid  | 158   |
 
 ###3.1 Backlight
 
@@ -147,4 +151,3 @@ Ther SerLCD v2.5 comes equipped with a 10k potentiometer to control the contrast
 ###4.3 Hi-Current Control Pin
 
 The SerLCD v2.5 uses a general purpose 1000mA PNP transistor to control the backlight. If you purchased the SerLCD module you may use this pin as a general purpose, high power control pin. If you issue the backlight on/off command to the SerLCD pin 15 (next to the last pin) will source VCC on/off. Pin 16 (last pin above 'www.sparkfun.com') is connected to ground.
-
