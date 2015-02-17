@@ -16,7 +16,7 @@ SerLCD v2.5 has some new features that make the SerLCD even more powerful and ec
 * New PIC 16F688 utilizes onboard UART for greater communication accuracy
 * Adjustable baud rates of 2400, 4800, 9600 (default), 14400, 19200, and 38400
 * Operational backspace
-* Greater process speed at 8MHz
+* Greater process speed at 10MHz
 * Incoming buffer stores up to 80 characters
 * Backlight transistor can handle up to 1 amp
 * Pulse width modulation of backlight allows direct control of backlight brightness and current consumption
