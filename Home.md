@@ -85,7 +85,7 @@ The HD44780 LCD controller is very common. The extended commands for this chip i
 | Blinking box cursor off | 0x0C          |
 | Set cursor position     | 0x80 + number |
 
-Please refer to the HD44780 datasheet for more information.
+Please refer to the [HD44780 datasheet](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf) for more information.
 
 Clear display and set cursor position are the two commands that affect the SerLCD the most. By sending these commands to the SerLCD the cursor position gets changed. This change is tracked by the firmware and cursor wrapping is performed normally. A cursor move to outside the viewable area is possible and the cursor position variable will be updated accurately.
 
