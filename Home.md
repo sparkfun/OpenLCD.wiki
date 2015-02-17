@@ -119,4 +119,19 @@ The splash screen is displayed for 500ms during boot-up and may be turned off if
 
 A new addition to the v2.5 firmware is the ability for the user to set their own splash scree (2 lines). To do this just set up the top 2 lines as you would like them to appear, then send the special character 124 (0x7C) followed by decimal 10 (0x0A) to save it to memory. To test just cycle power.
 
-To display the splash screen send special character 124 (0x7C) to the unit followed by decimal 9. Every time this command is sent to the unit 
+To display the splash screen send special character 124 (0x7C) to the unit followed by decimal 9. Every time this command is sent to the unit the Splash Screen Display option will toggle. That is, if the splash screen is currently being displayed, sending the 0x7C 0x09 commend will disable the splash screen during the next boot. Sending the 0x7C 0x09 command again will enable the splash screen.
+
+###3.4 Changing the Baud Rate
+
+The SerLCD v2.5 defaults to 9600 baud but can be set to a variety of baud rates. To change the baud rate first enter the command character 124 then:
+
+* 2400 baud enter 11 (0x0B)
+* 4800 baud enter 12 (0x0C)
+* 9600 baud enter 13 (0x0D)
+* 14400 baud enter 14 (0x0E)
+* 19200 baud enter 15 (0x0F)
+* 38400 baud enter 16 (0x10)
+
+If the SerLCD gets into an unknown state or you otherwise can't communicate with it enter 18 (0x12) at 9600 baud while the splash screen is active and the unit will reset to 9600 baud.
+
+
