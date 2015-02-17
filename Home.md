@@ -79,9 +79,44 @@ Underline cursor on 0x0E
 Underline cursor off 0x0C
 Blinking box cursor on 0x0D
 Blinking box cursor off 0x0C
-Set cursor position 0x80 + number
+Set cursor position 0x80 | number
 
 Please refer to the HD44780 datasheet for more information.
 
 Clear display and set cursor position are the two commands that affect the SerLCD the most. By sending these commands to the SerLCD the cursor position gets changed. This change is tracked by the firmware and cursor wrapping is performed normally. A cursor move to outside the viewable area is possible and the cursor position variable will be updated accurately.
 
+The viewable area cursor positions are as follows for almost all HD44780 based LCDs:
+
+16 Character Displays
+Line Number Viewable Cursor Positions
+1 0-15
+2 64-79
+3 16-31
+4 80-95
+
+20 Character Displays
+Line Number Viewable Cursor Positions
+1 0-19
+2 64-83
+3 20-39
+4 84-103
+
+To perform a cursor move a series of steps must occur:
+
+1) You will need to determine the correct decimal position to move to. For example, the viewable position three on the second line of a 16 character display is 66.
+
+2) Set bit 7 (the highest bit) of that decimal number to '1'. Position 66 + 128 = 194.
+
+3) Now transmit the special character 254 to tell the SerLCD you want to send a command.
+
+4) Finally, transmit the number 194. The cursor is now sitting in the third position of the second line.
+
+###3.4 Splash Screen
+
+The SerLCD v2.5 displays a splash screen by default. The splash screen ('SparkFun.com SerLCD v2') verifies that the unit is powered, working correctly, and that the connection to the LCD is correct.
+
+The splash screen is displayed for 500ms during boot-up and may be turned off if desired.
+
+A new addition to the v2.5 firmware is the ability for the user to set their own splash scree (2 lines). To do this just set up the top 2 lines as you would like them to appear, then send the special character 124 (0x7C) followed by decimal 10 (0x0A) to save it to memory. To test just cycle power.
+
+To display the splash screen send special character 124 (0x7C) to the unit followed by decimal 9. Every time this command is sent to the unit 
