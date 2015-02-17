@@ -74,19 +74,22 @@ To control what type of LCD the SerLCD module is attached to transmit the specia
 
 The HD44780 LCD controller is very common. The extended commands for this chip include but are not limited to following:
 
-HD44780 Commands
-Clear display 0x01
-Move cursor right one 0x14
-Move cursor left one 0x10
-Scroll right 0x1C
-Scroll left 0x18
-Turn visual display on 0x0C
-Turn visual display off 0x08
-Underline cursor on 0x0E
-Underline cursor off 0x0C
-Blinking box cursor on 0x0D
-Blinking box cursor off 0x0C
-Set cursor position 0x80 | number
+**HD44780 Commands**
+
+| Command                 | Value (HEX)   |
+|:-------------------------:|:---------------:|
+| Clear Display           | 0x01          |
+| Move cursor right one   | 0x14          |
+| Move cursor left one    | 0x10          |
+| Scroll right            | 0x1C          |
+| Scroll left             | 0x18          |
+| Turn visual display on  | 0x0C          |
+| Turn visual display off | 0x08          |
+| Underline cursor on     | 0x0E          |
+| Underline cursor off    | 0x0C          |
+| Blinking box cursor on  | 0x0D          |
+| Blinking box cursor off | 0x0C          |
+| Set cursor position     | 0x80 + number |
 
 Please refer to the HD44780 datasheet for more information.
 
