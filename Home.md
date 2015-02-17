@@ -39,9 +39,7 @@ The SerLCD is controlled using actual ASCII characters. This means that if you p
 
 The SerLCD v2.5 pulse width modulates the backlight via a 1A BJT transistor. This allows the user to set 1 of 30 different brightness settings.
 
-**Backlight Brightness**
-
-| Brightness | Value |
+| Backlight Brightness | Value |
 |:------------:|:-------:|
 | Off        | 128   |
 | 40% On     | 140   |
@@ -56,8 +54,6 @@ By sending the special command character 0x7C (decimal 124) followed by a number
 The SerLCD v2.5 firwamre includes settings to interface to the following types of LCDs: 2x16, 2x20, 4x16, 4x20.
 
 If you purchase the SerLCD soldered to an LCD it has already been configured to work with that specific LCD. You should not have to configure anything.
-
-**LCD Setup**
 
 | LCD Type           | Value |
 |:--------------------:|:-------:|
@@ -74,9 +70,7 @@ To control what type of LCD the SerLCD module is attached to transmit the specia
 
 The HD44780 LCD controller is very common. The extended commands for this chip include but are not limited to following:
 
-**HD44780 Commands**
-
-| Command                 | Value (HEX)   |
+| HD44780 Command                 | Value (HEX)   |
 |:-------------------------:|:---------------:|
 | Clear Display           | 0x01          |
 | Move cursor right one   | 0x14          |
