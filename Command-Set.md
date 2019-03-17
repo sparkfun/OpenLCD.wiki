@@ -19,7 +19,7 @@
 |ctrl+w	|23	|0x17	|Change baud to 1200bps|
 |ctrl+x	|24	|0x18	|Change the contrast. Follow Ctrl+x with number 0 to 255. 40 is default.|
 |ctrl+y	|25	|0x19	|Change the TWI address. Follow Ctrl+y with number 0 to 255. 114 (0x72) is default.|
-|c|trl+z	|26	|0x1A	|Enable/disable ignore RX pin on startup (ignore emergency reset)|
+|ctrl+z	|26	|0x1A	|Enable/disable ignore RX pin on startup (ignore emergency reset)|
 |ESC to '"'	|27-34	|0x1B-0x22	|Record line of pixel data to a custom character. Up to eight characters can be recorded. Each character is made up of 7 lines of pixel data. Each line of pixel data must be proceeded by the character position to record within. 0x1B = character 0. 0x22 = character 7. For example, 0x1C 01 1C 03 1C 07 1C 0F 1C 1F 1C 3F 1C 7F will draw a triangle in character location 1. Saved to NVM.|
 |'#' to '*'	|35-42	|0x23-0x2A	|Display custom character 0 through 7. For example, 0x24 will display the character stored in location 1. 0x28 will display character stored in location 5.|
 |'+'	|43	|0x2B	|Set RGB Backlight. Follow this command with three bytes representing Red, Green, Blue, backlight values. Supported on v1.1+ of SerLCD.|
