@@ -52,6 +52,7 @@ By sending the special command character 0x7C (decimal 124) followed by a number
 ###3.2 LCD Type Setup
 
 The SerLCD v2.5 firwamre includes settings to interface to the following types of LCDs: 2x16, 2x20, 4x16, 4x20.
+See also the [Command Set](https://github.com/sparkfun/OpenLCD/wiki/Command-Set) or the [SparkFun Hookup Guide](https://learn.sparkfun.com/tutorials/avr-based-serial-enabled-lcds-hookup-guide/firmware-overview).
 
 If you purchase the SerLCD soldered to an LCD it has already been configured to work with that specific LCD. You should not have to configure anything.
 
